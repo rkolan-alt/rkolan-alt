@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
+    <h1>
+        <img src="https://readme-typing-svg.herokuapp.com?font=Jetbrains+Mono&size=40&duration=3000&color=72bf6a&center=true&vCenter=true&width=600&lines=Hi+I'm+Rishab;Happy+you're+here!;" alt="Typing SVG"/>
+    </h1>
+</div>
 
-<!--
-**rkolan-alt/rkolan-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+    <p>
+        <strong>🎓 Data Science @ UCSD</strong> | 
+        <strong>🔧 Data Science Intern @ UCSD Health</strong> | 
+        <strong>📍 San Diego</strong>
+    </p>
+</div>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+    <p>
+        <i>I love to play work out, try new deserts, and sports betting</i>
+    </p>
+</div>
