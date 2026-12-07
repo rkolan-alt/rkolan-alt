@@ -14,6 +14,6 @@
 
 <div align="center">
     <p>
-        <i>I love to play work out, try new deserts, and sports betting</i>
+        <i>I love to play work out, explore fragrances, and taekwondo</i>
     </p>
 </div>
